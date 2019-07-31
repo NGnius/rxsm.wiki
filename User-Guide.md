@@ -11,7 +11,7 @@ NOTE: if no window opens, please complete all the configuration instructions (ri
 
 ## Configuration
 
-Once `rxsm.exe` has been run once, a file called config.json will appear in rxsm's folder. This can be used to customize certain aspects of rxsm. To start customizing, open config.json with your favourite text editor. It should look something like this:
+Once `rxsm.exe` has been run once, a file called config.json will appear in rxsm's folder. This can be used to customize certain aspects of rxsm. To start customizing, close the rxsm window (if it's open) and open config.json with your favourite text editor. It should look something like this:
 ```Javascript
 {
   "play-path": "C:\\path\\to\\play\\saves",
