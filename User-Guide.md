@@ -1,0 +1,54 @@
+# Getting Started
+
+NOTE: This primarily deals with running on Windows, but the general information also applies to Linux and MacOS (with minor tweaks to filenames)
+
+## Installation
+
+I know everyone is expecting a fancy installer, but it's unnecessary.
+To install rxsm, simply download and extract the zip file from the latest [release](https://github.com/NGnius/rxsm/releases). Be sure to get the one with "win" or "windows" in the name, as that's the version for Windows. It doesn't matter where you extract the zip file to. You can now run rxsm by double-clicking `rxsm.exe` in the folder you extracted the zip file to. 
+
+NOTE: if no window opens, please complete all the configuration instructions (right below this message)
+
+## Configuration
+
+Once `rxsm.exe` has been run once, a file called config.json will appear in rxsm's folder. This can be used to customize certain aspects of rxsm. To start customizing, open config.json with your favourite text editor. It should look something like this:
+```Javascript
+{
+  "play-path": "C:\\path\\to\\play\\saves",
+  "build-path": "C:\\path\\to\\build\\saves",
+  "creator": "unknown",
+  "force-creator?": false,
+  "log": "log.txt",
+  "copyable-save": "default_save"
+}
+```
+You only need to worry about the values to the right of `play-path` and `build-path`. **This DOES NOT mean you can delete 
+the other stuff**
+
+We'll start with `build-path` because it's more important.
+
+### build-path
+For `build-path`, the path value you should use is
+
+```C:\\Users\\[USER]\\AppData\\LocalLow\\Freejam\\RobocraftX\\Games```
+
+where **[USER]** is your Windows username. Please verify it is correct by pasting the path into the address bar near the top of File Explorer (aka My Computer, My PC, My Documents, etc.).  Replace `C:\\path\\to\\build\\saves` (or whatever your value is) with the path you just made. Note the double backslashes; those are necessary. A single backslash will work in File Explorer but not in config.json, so please double-up any backslashes when putting the value into config.json values.
+
+### play-path
+For `play-path`, the path value you should use is
+
+```[RobocraftX Install location]\\RobocraftX\\RobocraftX_Data\\StreamingAssets\\Games\\Freejam```
+
+where **[RobocraftX Install location]** is the actual location where Steam installed RobocraftX. You can find this in your Steam Library tab: `Right click RobocraftX's name in the menu > select Properties > go to the Local Files tab > Browse Local Files`. Replace `C:\\path\\to\\play\\saves` (or whatever your value is) with the path you just made. Note the double backslashes; those are necessary. A single backslash will work in File Explorer but not in config.json, so please double-up any backslashes when putting the value into config.json values.
+
+## Usage
+
+If you have completed the Installation and Configuration steps correctly, a window should open when you double-click rxsm.exe.
+
+Use the dropdown menu at the top of the window to select a save.
+
+Click the *activate* button to swap it into the active state so that RCX load its when you click on Build Game. **DO NOT do this while building a game, you may corrupt and/or delete both saves**
+
+Click the *save* button to save changes to the fields, and *cancel* to revert unsaved changes
+
+Click the *functional button* button to do functional things that a button would do.
