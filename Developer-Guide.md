@@ -14,7 +14,7 @@ Using your favourite terminal (or command prompt on Windows):
 4. Run rxsm by running the rxsm file created in `./deploy/[OS PLATFORM]/`.
 
 ## Configuration
-You may need to modify config.json as described in the [user guide](https://github.com/NGnius/rxsm/wiki/User-Guide#configuration).
+You may need to modify config.json as described in the [user guide](https://github.com/NGnius/rxsm/wiki/User-Guide#configuration). Try not to commit modifications to config.json, unless they are to add config values.
 
 # Development
 This assumes you have a basic knowledge of Go (aka golang). 
