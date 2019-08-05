@@ -2,6 +2,16 @@
 
 NOTE: This primarily deals with running on Windows, but the general information also applies to Linux and MacOS (with minor tweaks to filenames)
 
+## Updating
+
+### v0.0.1-gui to v0.0.2
+
+Steps:
+1. Download the v0.0.2 release zip file and extract it to a new folder
+2. Copy the config.json file from your v0.0.1 folder to the new v0.0.2 folder
+
+That's it. You should now be able to use the updated version of rxsm.
+
 ## Installation
 
 I know everyone is expecting a fancy installer, but it's unnecessary.
