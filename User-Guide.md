@@ -17,7 +17,7 @@ That's it. You should now be able to use the updated version of rxsm.
 I know everyone is expecting a fancy installer, but it's unnecessary.
 To install rxsm, simply download and extract the zip file from the latest [release](https://github.com/NGnius/rxsm/releases). Be sure to get the one with "win" or "windows" in the name, as that's the version for Windows. It doesn't matter where you extract the zip file to. You can now run rxsm by double-clicking `rxsm.exe` in the folder you extracted the zip file to. 
 
-NOTE: if no window opens, please complete all the configuration instructions (right below this message)
+NOTE: if no window opens, or no saves are shown when the window opens, please complete all the configuration instructions (right below this message)
 
 ## Configuration
 
@@ -35,7 +35,7 @@ Once `rxsm.exe` has been run once, a file called config.json will appear in rxsm
 You only need to worry about the values to the right of `play-path` and `build-path`. **This DOES NOT mean you can delete 
 the other stuff**
 
-We'll start with `build-path` because it's more important.
+We'll start with `build-path`.
 
 ### build-path
 For `build-path`, the path value you should use is
