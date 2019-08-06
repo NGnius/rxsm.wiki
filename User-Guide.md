@@ -55,12 +55,12 @@ where **[RobocraftX Install location]** is the actual location where Steam insta
 
 If you have completed the Installation and Configuration steps correctly, a window should open when you double-click rxsm.exe.
 
-Click the *Toggle Mode* button to switch from displaying "Play Games" to "Build Game" saves (or vice versa).
+Click the *Toggle Mode* button to switch from displaying "Play Games" to "Build Game" saves (or vice versa). The current mode is displayed just to the right of the button.
 
 Use the dropdown menu just below that to select a save.
 
-Click the *Activate* button to swap it into the active state so that RCX load its when you click on Build Game. **DO NOT do this while building a game, you may corrupt and/or delete both saves**
+Click the *Activate* button to swap it into the active state so that RCX load its when you click on Build Game. (Build mode only) **DO NOT do this while building a game, you may corrupt and/or delete both saves**
 
-Click the *Save* button to save changes to the fields, and *Cancel* to revert unsaved changes
+Click the *Save* button to save changes to the input fields, and *Cancel* to revert unsaved changes.
 
 Click the *Toggle Location* button to move the selected save to the opposite game-mode (Build->Play or Play->Build).
