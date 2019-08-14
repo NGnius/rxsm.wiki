@@ -4,6 +4,15 @@ NOTE: This primarily deals with running on Windows, but the general information 
 
 ## Updating
 
+### v0.0.2 or v0.0.2a to v0.0.3
+
+Steps:
+1. Download the v0.0.3 release zip file and extract it to a new folder
+2. Copy the config.json file from your v0.0.2 folder to the new v0.0.3 folder
+3. Edit config.json and swap "play-path" and "build-path" (if they are swapped by default)
+
+That's it. You should now be able to use the updated version of rxsm.
+
 ### v0.0.1-gui to v0.0.2
 
 Steps:
@@ -55,12 +64,14 @@ where **[RobocraftX Install location]** is the actual location where Steam insta
 
 If you have completed the Installation and Configuration steps correctly, a window should open when you double-click rxsm.exe.
 
-Click the *Toggle Mode* button to switch from displaying "Play Games" to "Build Game" saves (or vice versa). The current mode is displayed just to the right of the button.
+Click the *Toggle Mode* button to switch from displaying "Community Games" (formerly "Play Games") to "Creative Mode" (formerly "Build Game") saves (or vice versa). The current mode is displayed just to the right of the button.
 
 Use the dropdown menu just below that to select a save.
 
+Click the save's thumbnail to change it and *Save* to save the change. Your photo must be in the [jpeg](https://en.wikipedia.org/wiki/JPEG) format.
+
 Click the *Activate* button to swap it into the active state so that RCX load its when you click on Build Game. (Build mode only) **DO NOT do this while building a game, you may corrupt and/or delete both saves**
 
-Click the *Save* button to save changes to the input fields, and *Cancel* to revert unsaved changes.
+Click the *Save* button to save changes to the input fields & thumbnail, and *Cancel* to revert unsaved changes.
 
 Click the *Toggle Location* button to move the selected save to the opposite game-mode (Build->Play or Play->Build).
