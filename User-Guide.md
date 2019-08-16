@@ -70,7 +70,7 @@ Use the dropdown menu just below that to select a save.
 
 Click the save's thumbnail to change it and *Save* to save the change. Your photo must be in the [jpeg](https://en.wikipedia.org/wiki/JPEG) format.
 
-Click the *Activate* button to swap it into the active state so that RCX load its when you click on Build Game. (Build mode only) **DO NOT do this while building a game, you may corrupt and/or delete both saves**
+Click the *Activate* button or checkbox to swap the current save into the active state so that RCX load its when you click on Build Game. (Build mode only) **DO NOT do this while building a game, you may corrupt and/or delete both saves**
 
 Click the *Save* button to save changes to the input fields & thumbnail, and *Cancel* to revert unsaved changes.
 
