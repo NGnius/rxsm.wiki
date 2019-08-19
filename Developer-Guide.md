@@ -1,6 +1,6 @@
 # Getting Started
 If you're interested in helping improve rxsm, here's some instructions to get you started quickly.
-Ideally, you should use Linux for development because everything is harder on Windows, but realistically either should work.
+Ideally, you should use Linux for development because everything is harder on Windows, but realistically either should work. Mac is sort of a happy medium between the other two, but I can't provide support.
 
 ## Installation
 Using your favourite terminal (or command prompt on Windows):
@@ -11,7 +11,7 @@ Using your favourite terminal (or command prompt on Windows):
 
 3. Compile rxsm for the first time. This is as easy as running `./scripts/package-linux.sh` on Linux and `./scripts/package-windows.bat`(WIP) on Windows.
 
-4. Run rxsm by running the rxsm file created in `./deploy/[OS PLATFORM]/`.
+4. Run rxsm by running the rxsm file created in `./rxsm/deploy/[OS PLATFORM]/`.
 
 ## Configuration
 You may need to modify config.json as described in the [user guide](https://github.com/NGnius/rxsm/wiki/User-Guide#configuration). Try not to commit modifications to config.json, unless they are to add config values.
@@ -31,12 +31,14 @@ I have only one requirement, that applies to anywhere related to this project:
 **`Don't be a dick`**
 
 ## Structure
-The structure of the project is very simple, consisting of three main files:
+The structure of the project is very simple, consisting of three main files (contained in `./rxsm`):
 * `rxsm.go` is the main file which loads the configuration and creates the display and save handler.
 * `saver.go` contains the save handler object and functionality
-* `display.go` contains the display object and functionality
+* `main-display.go` contains the display object and functionality
+* `startup-dialog.go` contains the startup dialog window and functionality
 
 ## Reference Material
 * [Qt Widgets](https://doc.qt.io/qt-5/qtwidgets-index.html) NOTE: This is the C documentation. Go uses a similar naming scheme; to translate to the Go equivalent, capitalize the first letter of the function, and add a number at the end for overloaded functions.
 * [Gitflow overview & tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 * [RobocraftX subreddit (via placeholder url)](http://exmods.org)
+* [Exmods git server](https://git.exmods.org)
