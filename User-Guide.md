@@ -4,6 +4,12 @@ NOTE: This primarily deals with running on Windows, but the general information 
 
 ## Updating
 
+### v0.0.3 to v0.0.4
+
+Steps:
+1. Download the v0.0.4 release zip file and extract it to a new folder
+2. Copy the config.json file from your v0.0.3 folder to the new v0.0.4 folder
+
 ### v0.0.2 or v0.0.2a to v0.0.3
 
 Steps:
@@ -29,6 +35,11 @@ To install rxsm, simply download and extract the zip file from the latest [relea
 NOTE: if no window opens, or no saves are shown when the window opens, please complete all the configuration instructions (right below this message)
 
 ## Configuration
+
+Starting with v0.0.4, a prompt will appear if RXSM cannot find where you installed RobocraftX.
+You can find this location in Steam: `Right click RobocraftX's name in the Library menu > select Properties > go to the Local Files tab > Browse Local Files`
+
+### Advanced Configuration
 
 Once `rxsm.exe` has been run once, a file called config.json will appear in rxsm's folder. This can be used to customize certain aspects of rxsm. To start customizing, close the rxsm window (if it's open) and open config.json with your favourite text editor. It should look something like this:
 ```Javascript
