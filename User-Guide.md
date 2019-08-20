@@ -28,7 +28,7 @@ NOTE: if no saves are shown when the window opens, even after toggling the mode,
 ## Configuration
 
 Starting with v0.0.4, a prompt will appear if RXSM cannot find where you installed RobocraftX.
-You can find this location in Steam: `Right click RobocraftX's name in the Library menu > select Properties > go to the Local Files tab > Browse Local Files`
+You can find the RCX install location in Steam: `Right click RobocraftX's name in the Library menu > select Properties > go to the Local Files tab > Browse Local Files`
 
 ### Advanced Configuration
 
