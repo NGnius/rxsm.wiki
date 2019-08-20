@@ -14,11 +14,15 @@ A single 0 in any place is treated like null or nil. This can be used to indicat
 
 # Example
 
-    v0.0.2a
+`v0.0.2a`
 
 This is not a revision of a minor nor major release (revision of v0.0), and a bugfix revision of v0.0.2. v0.0.2a does not add any notable features. This version's full version information is as follows:
 * Major version: none
 * Minor version: none
 * Revision: 2a
+
+`v1.0.3`
+
+This is a revision of a major release (revision of v1.0). This revision is not of a minor release. v1.0.3 does not add any notable features that aren't already present in the v1 major version.
 
 
