@@ -43,8 +43,14 @@ Once `rxsm.exe` has been run once, a file called config.json will appear in rxsm
   "copyable-save": "default_save"
 }
 ```
-You only need to worry about the values to the right of `play-path` and `build-path`. **This DOES NOT mean you can delete 
-the other stuff**
+If you are having issues with saves not displaying, you only need to worry about the values to the right of `play-path` and `build-path`. **This DOES NOT mean you can delete the other stuff**
+
+### play-path
+For `play-path`, the path value you should use is
+
+```[RobocraftX Install location]\\RobocraftX\\RobocraftX_Data\\StreamingAssets\\Games\\Freejam```
+
+where **[RobocraftX Install location]** is the actual location where Steam installed RobocraftX. You can find this in your Steam Library tab: `Right click RobocraftX's name in the menu > select Properties > go to the Local Files tab > Browse Local Files`. Replace `C:\\path\\to\\play\\saves` (or whatever your value is) with the path you just made. Note the double backslashes; those are necessary. A single backslash will work in File Explorer but not in config.json, so please double-up any backslashes when putting the value into config.json values.
 
 ### build-path
 For `build-path`, the path value you should use is
@@ -53,12 +59,25 @@ For `build-path`, the path value you should use is
 
 where **[USER]** is your Windows username. Please verify it is correct by pasting the path into the address bar near the top of File Explorer (aka My Computer, My PC, My Documents, etc.).  Replace `C:\\path\\to\\build\\saves` (or whatever your value is) with the path you just made. Note the double backslashes; those are necessary. A single backslash will work in File Explorer but not in config.json, so please double-up any backslashes when putting the value into config.json values. If you're using an OS that doesn't use the escape character as a file separator, you can skip the slash double-up.
 
-### play-path
-For `play-path`, the path value you should use is
+### creator
+For `creator`, the text value should be your preferred online name (surrounded by quotation marks). 
 
-```[RobocraftX Install location]\\RobocraftX\\RobocraftX_Data\\StreamingAssets\\Games\\Freejam```
+This is the value that will be used for every save's `CreatorName` value, when `force-creator?` is set to `true`. This has no effect when `force-creator?` is `false`.
 
-where **[RobocraftX Install location]** is the actual location where Steam installed RobocraftX. You can find this in your Steam Library tab: `Right click RobocraftX's name in the menu > select Properties > go to the Local Files tab > Browse Local Files`. Replace `C:\\path\\to\\play\\saves` (or whatever your value is) with the path you just made. Note the double backslashes; those are necessary. A single backslash will work in File Explorer but not in config.json, so please double-up any backslashes when putting the value into config.json values.
+### force-creator?
+For `force-creator?`, the value can be `true` or `false` (without quotation marks).
+
+See [creator](https://github.com/NGnius/rxsm/wiki/User-Guide#creator) for more information.
+
+### log
+For `log`, the path value should be the location to save the log file.
+
+The file does not have to exist, but the folders specified in the path must exist.
+
+### copyable-save
+For `copyable-save`, the path value should be the location to the default save folder. This folder will be copied whenever the *New* button is clicked.
+
+The folder should be a valid RobocraftX save; it must contain all three files included in a save. See the `default_save` folder provided with all RXSM releases for an example.
 
 ## Usage
 
@@ -68,10 +87,12 @@ Click the *Toggle Mode* button to switch from displaying "Community Games" (form
 
 Use the dropdown menu just below that to select a save.
 
+Click the *New* button beside the dropdown menu to create a new save.
+
 Click the save's thumbnail to change it and *Save* to save the change. Your photo must be in the [jpeg](https://en.wikipedia.org/wiki/JPEG) format.
 
 Click the *Save* button to save changes to the input fields & thumbnail, and *Cancel* to revert unsaved changes.
 
-Click the *Activate* button or checkbox to swap the current save into the active state so that RCX load its when you click on Build Game. (Build mode only)
+Click the *Activate* checkbox to change the current save into the active state so that RCX load its when you click on Build Game. (Build mode only)
 
 Click the *Toggle Location* button to move the selected save to the opposite game-mode (Build->Play or Play->Build).
