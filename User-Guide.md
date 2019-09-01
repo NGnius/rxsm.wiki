@@ -2,7 +2,7 @@
 
 NOTE: This primarily deals with running on Windows, but the general information also applies to Linux and MacOS (with minor tweaks to filenames).
 
-If you have questions, please ask them on the [ExMods Discord server](https://discord.gg/xjnFxQV).
+If you have questions after reading this guide, please ask them on the [ExMods Discord server](https://discord.gg/xjnFxQV).
 
 ## Updating
 
