@@ -42,44 +42,56 @@ Once `rxsm.exe` has been run once, a file called config.json will appear in rxsm
   "creator": "unknown",
   "force-creator?": false,
   "log": "log.txt",
-  "copyable-save": "default_save"
+  "copyable-save": "default_save",
+  "icon": "icon.svg",
+  "force-unique-ids?": false
 }
 ```
 If you are having issues with saves not displaying, you only need to worry about the values to the right of `play-path` and `build-path`. **This DOES NOT mean you can delete the other stuff**
 
 ### play-path
-For `play-path`, the path value you should use is
+The location of your community/play mode game saves. The path value you should use is
 
 ```[RobocraftX Install location]\\RobocraftX\\RobocraftX_Data\\StreamingAssets\\Games\\Freejam```
 
 where **[RobocraftX Install location]** is the actual location where Steam installed RobocraftX. You can find this in your Steam Library tab: `Right click RobocraftX's name in the menu > select Properties > go to the Local Files tab > Browse Local Files`. Replace `C:\\path\\to\\play\\saves` (or whatever your value is) with the path you just made. Note the double backslashes; those are necessary. A single backslash will work in File Explorer but not in config.json, so please double-up any backslashes when putting the value into config.json values.
 
 ### build-path
-For `build-path`, the path value you should use is
+The location of your creative/build mode game saves. The path you should use is
 
 ```C:\\Users\\[USER]\\AppData\\LocalLow\\Freejam\\RobocraftX\\Games```
 
 where **[USER]** is your Windows username. Please verify it is correct by pasting the path into the address bar near the top of File Explorer (aka My Computer, My PC, My Documents, etc.).  Replace `C:\\path\\to\\build\\saves` (or whatever your value is) with the path you just made. Note the double backslashes; those are necessary. A single backslash will work in File Explorer but not in config.json, so please double-up any backslashes when putting the value into config.json values. If you're using an OS that doesn't use the escape character as a file separator, you can skip the slash double-up.
 
 ### creator
-For `creator`, the text value should be your preferred online name (surrounded by quotation marks). 
+Your preferred online name (surrounded by quotation marks). 
 
-This is the value that will be used for every save's `CreatorName` value, when `force-creator?` is set to `true`. This has no effect when `force-creator?` is `false`.
+This is the value that will be used for every save's `CreatorName` value when `force-creator?` is set to `true`. This has no effect when `force-creator?` is `false`.
 
 ### force-creator?
-For `force-creator?`, the value can be `true` or `false` (without quotation marks).
+Whether to force the `creator` value for all GameData.json files. The value can be `true` or `false` (without quotation marks).
 
 See [creator](https://github.com/NGnius/rxsm/wiki/User-Guide#creator) for more information.
 
 ### log
-For `log`, the path value should be the location to save the log file.
+The location to save the log file.
 
-The file does not have to exist, but the folders specified in the path must exist.
+The file does not have to exist, but the folders specified in the path must exist. The location must be a file, not a folder.
 
 ### copyable-save
-For `copyable-save`, the path value should be the location to the default save folder. This folder will be copied whenever the *New* button is clicked.
+The path value of the location to the default save folder. This folder will be copied whenever the *New* button is clicked.
 
 The folder should be a valid RobocraftX save; it must contain all three files included in a save. See the `default_save` folder provided with all RXSM releases for an example.
+
+### icon
+The icon displayed in the taskbar and upper-left corner of the RXSM window. 
+
+Two icons are included in the RXSM folder. By default, `icon.svg` is used, but `icon-min.svg` can be specified as icon instead. Other files in SVG or JPG formats can be used too.
+
+### force-unique-ids?
+Whether to enforce unique IDs in GameData.json files. The value can be `true` or `false` (without quotation marks).
+
+It is recommended to be set to `true`, but is set to `false` by default to prevent modifications to GameData.json files.
 
 ## Usage
 
