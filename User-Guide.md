@@ -10,7 +10,7 @@ If you have questions, please ask them on the [ExMods Discord server](https://di
 
 Steps:
 1. Download the new version's zip file and extract it to a new folder
-2. Copy the config.json file from your old versions's folder to the new folder
+2. Copy the config.json file from your old version's folder to the new folder
 
 That's it. You should now be able to use the updated version of rxsm.
 
