@@ -1,4 +1,4 @@
-## Welcome to the RXSM Wiki!
+## ![RXSM logo](https://raw.githubusercontent.com/NGnius/rxsm/develop/resources/images/icon-64.png) Welcome to the RXSM Wiki!
 
 For the user guide, go here: https://github.com/NGnius/rxsm/wiki/User-Guide
 
