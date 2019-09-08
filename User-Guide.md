@@ -36,7 +36,7 @@ Edit config.json and swap "play-path" and "build-path" (if they are swapped by d
 # Installation
 
 I know everyone is expecting a fancy installer, but it's unnecessary.
-To install rxsm, simply download and extract the zip file from the latest [release](https://github.com/NGnius/rxsm/releases). Be sure to get the one with "win" or "windows" in the name, as that's the version for Windows. It doesn't matter where you extract the zip file to. You can now run rxsm by double-clicking `rxsm.exe` in the folder you extracted the zip file to. 
+To install rxsm, simply download and extract the zip file from the latest [release](https://github.com/NGnius/rxsm/releases). Be sure to get the one with "win" or "windows" in the name, as that's the version for Windows. You can now run rxsm by double-clicking `rxsm.exe` in the folder you extracted the zip file to. 
 
 NOTE: if no saves are shown when the window opens, even after toggling the mode, please complete all the configuration instructions (right below this message)
 
@@ -126,16 +126,23 @@ RXSM's version. This is used to keep track necessary upgrade code, so you probab
 
 If you have completed the Installation and Configuration steps correctly, a window should open when you double-click rxsm.exe.
 
-Click the *Toggle Mode* button to switch from displaying "Community Games" (formerly "Play Games") to "Creative Mode" (formerly "Build Game") saves (or vice versa). The current mode is displayed just to the right of the button.
+## Main Window
+![Main Window](https://raw.githubusercontent.com/NGnius/rxsm/develop/resources/images/main.png)
 
-Use the dropdown menu just below that to select a save.
+Click a tab in the tab menu to switch between displaying "Community Games" ("Play") and "Creative Mode" ("Build") saves.
 
-Click the *New* button beside the dropdown menu to create a new save.
+Click the gear icon to open the settings menu.
 
-Click the save's thumbnail to change it and *Save* to save the change. Your photo must be in the [jpeg](https://en.wikipedia.org/wiki/JPEG) format.
+Use the dropdown menu just below the tab menu to select a save.
 
-Click the *Save* button to save changes to the input fields & thumbnail, and *Cancel* to revert unsaved changes.
+Click *New* beside the dropdown menu to create a new save.
 
-Click the *Activate* checkbox to change the current save into the active state so that RCX load its when you click on Build Game. (Build mode only)
+Click the save's thumbnail to change it and *Save* to save the change. Your photo must be in the [JPEG](https://en.wikipedia.org/wiki/JPEG) format (and end with `.jpg`).
 
-Click the *Toggle Location* button to move the selected save to the opposite game-mode (Build->Play or Play->Build).
+Click *Save* to save changes to the input fields & thumbnail, and *Cancel* to revert unsaved changes.
+
+Click *Activate* to change the current save into the active state so that RCX load its when you click on Build Game. (Build mode only)
+
+Click *Toggle Location* to move the selected save to the opposite game-mode (Build->Play or Play->Build).
+
+Click *Versions* to open the versions menu.
