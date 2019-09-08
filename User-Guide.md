@@ -1,3 +1,4 @@
+# ![RXSM logo](https://raw.githubusercontent.com/NGnius/rxsm/develop/resources/images/icon-64.png) RXSM User Guide
 # Table of Contents
 
 **[Getting Started](#getting-started)**
@@ -56,7 +57,10 @@ Once `rxsm.exe` has been run once, a file called config.json will appear in rxsm
   "log": "log.txt",
   "copyable-save": "default_save",
   "icon": "icon.svg",
-  "force-unique-ids?": false
+  "force-unique-ids?": false,
+  "settings-icon": "settings.svg",
+  "snapshot-period": 0,
+  "version": "v1.0.0"
 }
 ```
 If you are having issues with saves not displaying, you only need to worry about the values to the right of `play-path` and `build-path`. **This DOES NOT mean you can delete the other stuff**
@@ -104,6 +108,19 @@ Two icons are included in the RXSM folder. By default, `icon.svg` is used, but `
 Whether to enforce unique IDs in GameData.json files. The value can be `true` or `false` (without quotation marks).
 
 It is recommended to be set to `true`, but is set to `false` by default to prevent modifications to GameData.json files.
+
+### settings-icon
+The icon displayed to the right of the save mode tab, for opening the settings menu.
+
+By default, this is set to use the `settings.svg` icon. Any file in SVG or JPG format can be used instead.
+
+### snapshot-period
+The time, in nanoseconds, between snapshots of the active save. RXSM must be open for these to occur.
+
+Set the time to 0 to disable it. If no changes have occurred during a during a time period, a snapshot will not be created.
+
+### version
+RXSM's version. This is used to keep track necessary upgrade code, so you probably shouldn't modify this.
 
 # Usage
 
