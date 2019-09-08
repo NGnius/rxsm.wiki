@@ -1,10 +1,22 @@
+# Table of Contents
+
+**[Getting Started](#getting-started)**
+
+**[Updating](#updating)**
+
+**[Installation](#installation)**
+
+**[Configuration](#configuration)**
+
+**[Usage](#usage)**
+
 # Getting Started
 
 NOTE: This primarily deals with running on Windows, but the general information also applies to Linux and MacOS (with minor tweaks to filenames).
 
 If you have questions after reading this guide, please ask them on the [ExMods Discord server](https://discord.gg/xjnFxQV).
 
-## Updating
+# Updating
 
 ### Most Versions
 
@@ -20,14 +32,14 @@ Along with the instructions for [most versions](https://github.com/NGnius/rxsm/w
 
 Edit config.json and swap "play-path" and "build-path" (if they are swapped by default)
 
-## Installation
+# Installation
 
 I know everyone is expecting a fancy installer, but it's unnecessary.
 To install rxsm, simply download and extract the zip file from the latest [release](https://github.com/NGnius/rxsm/releases). Be sure to get the one with "win" or "windows" in the name, as that's the version for Windows. It doesn't matter where you extract the zip file to. You can now run rxsm by double-clicking `rxsm.exe` in the folder you extracted the zip file to. 
 
 NOTE: if no saves are shown when the window opens, even after toggling the mode, please complete all the configuration instructions (right below this message)
 
-## Configuration
+# Configuration
 
 Starting with v0.0.4, a prompt will appear if RXSM cannot find where you installed RobocraftX.
 You can find the RCX install location in Steam: `Right click RobocraftX's name in the Library menu > select Properties > go to the Local Files tab > Browse Local Files`
@@ -93,7 +105,7 @@ Whether to enforce unique IDs in GameData.json files. The value can be `true` or
 
 It is recommended to be set to `true`, but is set to `false` by default to prevent modifications to GameData.json files.
 
-## Usage
+# Usage
 
 If you have completed the Installation and Configuration steps correctly, a window should open when you double-click rxsm.exe.
 
