@@ -17,7 +17,7 @@ Using your favourite terminal (or command prompt on Windows):
 You may need to modify config.json as described in the [user guide](https://github.com/NGnius/rxsm/wiki/User-Guide#configuration). Try not to commit modifications to config.json, unless they are to add config values.
 
 # Development
-This assumes you have a basic knowledge of Go (aka golang). 
+This assumes you have a basic knowledge of [Go (aka golang)](https://golang.org/). 
 If not, I'd recommend reading about the language, especially it's syntax, before proceeding.
 
 ## Goals and Requirements
@@ -36,9 +36,14 @@ The structure of the project is very simple, consisting of three main files (con
 * `saver.go` contains the save handler object and functionality
 * `main-display.go` contains the display object and functionality
 * `startup-dialog.go` contains the startup dialog window and functionality
+* `config.go` contains the config.json parser and loader
+* `settings-dialog.go` contains the settings dialog window and functionality
+* `versioning.go` contains the save versioning object and functionality using [go-git](https://github.com/src-d/go-git)
+* `version-dialog.go` contains the versions dialog window and functionality
 
 ## Reference Material
 * [Qt Widgets](https://doc.qt.io/qt-5/qtwidgets-index.html) NOTE: This is the C documentation. Go uses a similar naming scheme; to translate to the Go equivalent, capitalize the first letter of the function, and add a number at the end for overloaded functions.
+* [Go-Git Reference](https://godoc.org/gopkg.in/src-d/go-git.v4)
 * [Gitflow overview & tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
-* [RobocraftX subreddit (via placeholder url)](http://exmods.org)
+* [Exmods Discord server (for any sort of help)](http://discord.exmods.org)
 * [Exmods git server](https://git.exmods.org)
